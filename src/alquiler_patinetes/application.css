@@ -1,0 +1,160 @@
+/* Fondo general */
+.root, .border-pane, .anchor-pane, .vbox, .hbox {
+    -fx-background-color: linear-gradient(to bottom right, #f5f7fa, #c3cfe2);
+    -fx-font-family: 'Segoe UI', Arial, sans-serif;
+    -fx-font-size: 14px;
+}
+
+/* Labels principales (encabezados grandes) */
+.label {
+    -fx-font-family: 'Segoe UI Semibold', Arial, sans-serif;
+    -fx-text-fill: #23395d;
+    -fx-font-size: 14px;
+}
+
+.label:focused, .label .text {
+    -fx-font-weight: bold;
+    -fx-effect: dropshadow(one-pass-box, #b8c6db88, 3, 0.7, 1, 1);
+}
+
+/* Encabezados */
+.label[styleClass~="header"], .label[font~="22.0"], .label[font~="20.0"] {
+    -fx-font-size: 22px;
+    -fx-text-fill: #202a44;
+    -fx-font-weight: bold;
+    -fx-padding: 10 0 4 0;
+    -fx-effect: dropshadow(gaussian, #c7eaff66, 5, 0.4, 0, 1);
+    -fx-background-color: transparent;
+}
+
+/* TextFields y DatePickers */
+.text-field, .date-picker {
+    -fx-background-color: #f7fafd, #e2e7ef;
+    -fx-background-insets: 0, 1;
+    -fx-background-radius: 8px;
+    -fx-border-radius: 8px;
+    -fx-border-color: #b8c6db;
+    -fx-border-width: 1;
+    -fx-prompt-text-fill: #9badc1;
+    -fx-text-fill: #466ca6;
+}
+
+.text-field:focused, .date-picker:focused {
+    -fx-border-color: #3c6fa3;
+    -fx-effect: dropshadow(one-pass-box, #b3edff66, 3, 0.7, 0, 2);
+}
+
+/* Botones */
+.button {
+    -fx-background-color: linear-gradient(to bottom, #8fd3f4, #84fab0);
+    -fx-background-radius: 8;
+    -fx-border-radius: 8;
+    -fx-border-color: #b8c6db;
+    -fx-border-width: 1;
+    -fx-font-size: 14px;
+    -fx-font-family: 'Segoe UI Semibold', Arial, sans-serif;
+    -fx-text-fill: #17576e;
+    -fx-cursor: hand;
+    -fx-padding: 7 22 7 22;
+    -fx-effect: dropshadow(one-pass-box, #b3edff66, 2, 0.2, 0, 2);
+    -fx-transition: all 0.2s;
+}
+
+.button:hover {
+    -fx-background-color: linear-gradient(to bottom, #b8c6db, #f5f7fa);
+    -fx-text-fill: #23395d;
+}
+
+/* Botón especial eliminar */
+.button#botonEliminar, .button[style*="D13C21"] {
+    -fx-background-color: linear-gradient(to bottom, #ea8e8e, #f87666);
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-border-color: #b52222;
+}
+
+.button#botonEliminar:hover, .button[style*="D13C21"]:hover {
+    -fx-background-color: #ce2323;
+    -fx-text-fill: #fff;
+}
+
+/* Botón especial alta */
+.button#botonAlta, .button[style*="85E06E"] {
+    -fx-background-color: linear-gradient(to bottom, #caf6b1, #8de063 85%);
+    -fx-text-fill: #175728;
+    -fx-font-weight: bold;
+    -fx-border-color: #81c784;
+}
+
+.button#botonAlta:hover, .button[style*="85E06E"]:hover {
+    -fx-background-color: #94e17f;
+    -fx-text-fill: #103d23;
+}
+
+
+/* TableView */
+.table-view {
+    -fx-background-color: #ecf4fb;
+    -fx-table-cell-border-color: #b8c6db;
+    -fx-base: #e2eafc;
+    -fx-selection-bar: #a3b7e0;
+    -fx-selection-bar-non-focused: #cbe7fa;
+    -fx-font-size: 13px;
+}
+.table-view .column-header-background {
+    -fx-background-color: linear-gradient(to bottom, #dbeafe, #b6cddb);
+    -fx-border-color: #b8c6db;
+}
+.table-view .column-header, .table-view .filler {
+    -fx-background-color: transparent;
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+}
+.table-view .table-row-cell {
+    -fx-background-insets: 0;
+    -fx-padding: 0 0 0 0;
+}
+.table-row-cell:filled:selected, .table-cell:filled:selected {
+    -fx-background-color: #b6dcfa;
+    -fx-text-fill: #193757;
+}
+
+.table-row-cell:odd {
+    -fx-background-color: #edf6fa;
+}
+.table-row-cell:even {
+    -fx-background-color: #f7fafd;
+}
+.table-row-cell:hover {
+    -fx-background-color: #d4eefc;
+}
+
+/* Pagination */
+.pagination {
+    -fx-background-color: transparent;
+}
+.pagination .button {
+    -fx-padding: 3 10 3 10;
+    -fx-background-radius: 5;
+}
+
+/* HBox, VBox padding general */
+.hbox, .vbox {
+    -fx-spacing: 12;
+    -fx-padding: 10 15 10 15;
+}
+
+/* DatePicker popup y Calendar */
+.date-picker-popup > * {
+    -fx-background-color: #f5fafd;
+}
+
+/* Alerta personalizada */
+.dialog-pane {
+    -fx-background-color: #e7f3ff;
+}
+
+.dialog-pane .label {
+    -fx-text-fill: #2e4369;
+    -fx-font-size: 14px;
+}

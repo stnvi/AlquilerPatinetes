@@ -1,0 +1,22 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "type": "java",
+      "name": "Main",
+      "request": "launch",
+      "mainClass": "AP_IvánTorresSierra/alquiler_patinetes.Main",
+      "projectName": "AP_IvánTorresSierra"
+    },
+    {
+      "name": "Launch Java App",
+      "type": "java",
+      "request": "launch",
+      "mainClass": "alquiler_patinetes.Main",
+      "projectName": "AP_IvánTorresSierra",
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal",
+      "vmArgs": "--module-path C:\\javafx-sdk-25.0.1\\lib --add-modules javafx.controls,javafx.fxml,javafx.graphics"
+    }
+  ]
+}

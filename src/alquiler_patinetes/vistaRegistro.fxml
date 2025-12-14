@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.DatePicker?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.ColumnConstraints?>
+<?import javafx.scene.layout.GridPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.RowConstraints?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+
+<BorderPane minHeight="552.0" minWidth="742.0" stylesheets="@application.css" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="alquiler_patinetes.ControladorRegistro">
+    <top>
+        <VBox alignment="CENTER" spacing="8.0" stylesheets="@application.css">
+            <children>
+                <Label text="ALQUILER PATINETES">
+                    <font><Font size="22.0" /></font>
+                </Label>
+                <Label text="REGISTRO">
+                    <font><Font size="22.0" /></font>
+                </Label>
+            </children>
+            <padding>
+                <Insets bottom="10.0" left="12.0" right="12.0" top="14.0" />
+            </padding>
+        </VBox>
+    </top>
+    <center>
+        <VBox alignment="CENTER">
+            <children>
+                <GridPane alignment="CENTER" hgap="20.0" vgap="14.0">
+                    <padding>
+                        <Insets bottom="20.0" left="40.0" right="40.0" top="20.0" />
+                    </padding>
+                    <!-- Fila 0 -->
+                    <Label text="DNI" GridPane.columnIndex="0" GridPane.rowIndex="0">
+                        <font><Font size="14.0" /></font>
+                    </Label>
+                    <TextField fx:id="txtDNI" promptText="Introduzca su DNI" GridPane.columnIndex="1" GridPane.rowIndex="0" />
+                    <!-- Fila 1 -->
+                    <Label text="NOMBRE COMPLETO" GridPane.columnIndex="0" GridPane.rowIndex="1">
+                        <font><Font size="14.0" /></font>
+                    </Label>
+                    <TextField fx:id="txtNombre" promptText="Introduzca su nombre" GridPane.columnIndex="1" GridPane.rowIndex="1" />
+                    <!-- Fila 2 -->
+                    <Label text="TELÉFONO" GridPane.columnIndex="0" GridPane.rowIndex="2">
+                        <font><Font size="14.0" /></font>
+                    </Label>
+                    <TextField fx:id="txtTelefono" promptText="Introduzca su teléfono" GridPane.columnIndex="1" GridPane.rowIndex="2" />
+                    <!-- Fila 3 -->
+                    <Label text="EMAIL" GridPane.columnIndex="0" GridPane.rowIndex="3">
+                        <font><Font size="14.0" /></font>
+                    </Label>
+                    <TextField fx:id="txtEmail" promptText="Introduzca su email" GridPane.columnIndex="1" GridPane.rowIndex="3" />
+                    <!-- Fila 4 -->
+                    <Label text="PATINETE" GridPane.columnIndex="0" GridPane.rowIndex="4">
+                        <font><Font size="14.0" /></font>
+                    </Label>
+                    <HBox spacing="8.0" GridPane.columnIndex="1" GridPane.rowIndex="4">
+                        <children>
+                            <TextField fx:id="txtPatinete" editable="false" promptText="Número de serie" HBox.hgrow="ALWAYS" />
+                            <Button fx:id="botonBuscar" minWidth="40.0" mnemonicParsing="false" onAction="#irListaPatinetes" text="🔎" />
+                        </children>
+                    </HBox>
+                    <!-- Fila 5 -->
+                    <Label text="FECHA DE RECOGIDA" GridPane.columnIndex="0" GridPane.rowIndex="5">
+                        <font><Font size="14.0" /></font>
+                    </Label>
+                    <DatePicker fx:id="dpRecogida" promptText="DD/MM/AAAA" GridPane.columnIndex="1" GridPane.rowIndex="5" />
+                    <!-- Fila 6 -->
+                    <Label text="FECHA DE DEVOLUCIÓN" GridPane.columnIndex="0" GridPane.rowIndex="6">
+                        <font><Font size="14.0" /></font>
+                    </Label>
+                    <DatePicker fx:id="dpDevolucion" promptText="DD/MM/AAAA" GridPane.columnIndex="1" GridPane.rowIndex="6" />
+               <columnConstraints>
+                  <ColumnConstraints />
+                  <ColumnConstraints />
+               </columnConstraints>
+               <rowConstraints>
+                  <RowConstraints />
+                  <RowConstraints />
+                  <RowConstraints />
+                  <RowConstraints />
+                  <RowConstraints />
+                  <RowConstraints />
+                  <RowConstraints />
+               </rowConstraints>
+                </GridPane>
+            </children>
+        </VBox>
+    </center>
+    <bottom>
+        <HBox alignment="CENTER" spacing="25.0">
+            <children>
+                <Button fx:id="botonLimpiarDatos" minWidth="120.0" mnemonicParsing="false" onAction="#limpiarDatos" text="Limpiar datos" />
+                <Button fx:id="botonGuardar" minWidth="120.0" mnemonicParsing="false" onAction="#guardarRegistro" text="Aceptar" />
+                <Button fx:id="botonConsulta" minWidth="160.0" mnemonicParsing="false" onAction="#irConsulta" text="Ir a página de consulta" />
+            </children>
+            <padding>
+                <Insets bottom="20.0" top="20.0" />
+            </padding>
+        </HBox>
+    </bottom>
+</BorderPane>
